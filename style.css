@@ -1,0 +1,65 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+    text-align: center;
+    direction: rtl;
+}
+
+h1 {
+    background: #222;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+#search {
+    padding: 10px;
+    width: 60%;
+    margin: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.car-item {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.car-item:hover {
+    transform: scale(1.05);
+}
+
+.car-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
